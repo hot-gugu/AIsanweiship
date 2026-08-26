@@ -122,3 +122,4 @@
   overlay.querySelectorAll('.gaa-suggestion').forEach((button) => button.addEventListener('click', () => ask(button.textContent)));
   document.addEventListener('keydown', (event) => { if (event.key === 'Escape') setOpen(false); });
 })();
+
